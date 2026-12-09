@@ -1,0 +1,35 @@
+<svg width="800" height="100" viewBox="0 0 800 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Blue Neon Glow Filter -->
+    <filter id="blueNeon" x="-20%" y="-40%" width="140%" height="180%">
+      <feGaussianBlur in="SourceGraphic" stdDeviation="3" result="blur1" />
+      <feGaussianBlur in="SourceGraphic" stdDeviation="8" result="blur2" />
+      <feMerge>
+        <feMergeNode in="blur2" />
+        <feMergeNode in="blur1" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <filter id="borderGlow" x="-10%" y="-20%" width="120%" height="140%">
+      <feGaussianBlur stdDeviation="2.5" result="glow" />
+      <feMerge>
+        <feMergeNode in="glow" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Subtle dark card so the blue neon glow pops in both Light & Dark mode -->
+  <rect x="24" y="12" width="752" height="76" rx="10" fill="#0d1117" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="1" filter="url(#borderGlow)" />
+
+  <!-- Neon Quote Text -->
+  <text x="400" y="47" text-anchor="middle" fill="#e0f2fe" stroke="#00d4ff" stroke-width="0.35" filter="url(#blueNeon)" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="18" font-style="italic" letter-spacing="0.4">
+    "IT is what IT IS"
+  </text>
+
+  <!-- Author -->
+  <text x="400" y="70" text-anchor="middle" fill="#7dd3fc" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11.5" letter-spacing="1.6">
+    <!-- — EDSGER W. DIJKSTRA -->
+  </text>
+</svg>
