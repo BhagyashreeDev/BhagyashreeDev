@@ -1,124 +1,124 @@
 <div align="center">
 
-<!-- Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:be123c,100:0f172a&height=200&section=header&text=Bhagyashree%20Badadal&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Full%20Stack%20Developer%20%E2%80%A2%20Java%20%7C%20Spring%20Boot%20%7C%20Node.js%20%7C%20React&descAlignY=58&descSize=16" width="100%" alt="Bhagyashree Badadal Header" />
+<!-- Simple Typing Animation for Name -->
+<img src="https://readme-typing-svg.herokuapp.com?font=Inter&weight=700&size=32&duration=2500&pause=1500&color=8B949E&center=true&vCenter=true&width=480&height=55&lines=Bhagyashree+Badadal" alt="Bhagyashree Badadal" />
 
-<!-- Typing Dynamic Tagline -->
-<img src="https://readme-typing-svg.herokuapp.com?font=Plus+Jakarta+Sans&weight=600&size=19&duration=2800&pause=1200&color=FB7185&center=true&vCenter=true&width=650&lines=Full+Stack+Java+%26+Node.js+Developer;Spring+Boot+%E2%80%A2+React+%E2%80%A2+MySQL+%E2%80%A2+REST+APIs;Building+reliable%2C+production-grade+applications;Open+to+Full-Time+Software+Engineering+Roles" alt="Typing SVG" />
+<p>Full Stack Developer · Java · Spring Boot · Node.js · React · PHP · MySQL · MongoDB</p>
 
-<br/>
-
-<!-- Social & Portfolio Badges -->
-<a href="https://bhagyashreedev.github.io/Portfolio/" target="_blank">
-  <img src="https://img.shields.io/badge/Live_Portfolio-be123c?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live Portfolio"/>
-</a>
-<a href="https://linkedin.com/in/bhagyashreebadadal" target="_blank">
-  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-</a>
-<a href="mailto:bhagyashree.b.eng@gmail.com">
-  <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-</a>
-<a href="https://github.com/BhagyashreeDev">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-</a>
+<p>
+  <a href="https://bhagyashreedev.github.io/Portfolio/">Portfolio</a> ·
+  <a href="https://linkedin.com/in/bhagyashreebadadal">LinkedIn</a> ·
+  <a href="mailto:bhagyashree.b.eng@gmail.com">Email</a> ·
+  <a href="https://github.com/BhagyashreeDev">GitHub</a>
+</p>
 
 </div>
 
-<br/>
+---
 
-## 🌸 About Me
+### About Me
 
-- **IT Intern at Invicto Labs Inc.** — Building web data extraction and workflow automation using **Node.js, Puppeteer, and Express.js**. Developing multi-stage copilots with **Google Gemini multimodal models** for page-level verification.
-- **Former Software Developer Intern at L&T Technology Services (LTTS)** — Migrated legacy cross-platform applications from Xamarin.Forms to **.NET MAUI**, working directly with **MVVM architectural design patterns**.
-- **Full Stack Java Trainee at Kodnest** & Pre-trained Backend Developer at **Revature** — Built production-grade e-commerce applications with Spring Boot, React, MySQL, and JWT authentication.
-- **Education** — B.E. in Information Science and Engineering (**CGPA: 9.14**) from Sri Siddhartha Institute of Technology, Tumkur.
-- **Certifications** — Java Gold & SQL Gold on HackerRank.
+- **IT Intern at Invicto Labs Inc.** — Building web data extraction and automation workflows with Node.js, Puppeteer, and Express.js, along with multi-stage copilots using Google Gemini models.
+- **Former Software Developer Intern at L&T Technology Services (LTTS)** — Worked on migrating a crane-monitoring mobile app from Xamarin.Forms to .NET MAUI using MVVM patterns.
+- **Full Stack Java Trainee at Kodnest** — Built end-to-end applications using Spring Boot, React, MySQL, REST APIs, and JWT authentication.
+- **Education & Certifications** — B.E. in Information Science and Engineering (CGPA: 9.14) · HackerRank Java (Gold) & SQL (Gold).
 
 ---
 
-## Tech Stack
+### Tools & Technologies
+
+**Languages**  
+![Java](https://img.shields.io/badge/Java-181717?style=flat-square&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-181717?style=flat-square&logo=javascript&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-181717?style=flat-square&logo=php&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-181717?style=flat-square&logo=mysql&logoColor=white)
+
+**Backend & APIs**  
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-181717?style=flat-square&logo=springboot&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-181717?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-181717?style=flat-square&logo=express&logoColor=white)
+![Hibernate](https://img.shields.io/badge/Hibernate-181717?style=flat-square&logo=hibernate&logoColor=white)
+![JWT](https://img.shields.io/badge/JWT-181717?style=flat-square&logo=jsonwebtokens&logoColor=white)
+![Maven](https://img.shields.io/badge/Maven-181717?style=flat-square&logo=apachemaven&logoColor=white)
+![Apache Kafka](https://img.shields.io/badge/Apache_Kafka-181717?style=flat-square&logo=apachekafka&logoColor=white)
+
+**Frontend**  
+![React](https://img.shields.io/badge/React-181717?style=flat-square&logo=react&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-181717?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-181717?style=flat-square&logo=css&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-181717?style=flat-square&logo=bootstrap&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-181717?style=flat-square&logo=tailwindcss&logoColor=white)
+
+**Databases**  
+![MySQL](https://img.shields.io/badge/MySQL-181717?style=flat-square&logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-181717?style=flat-square&logo=mongodb&logoColor=white)
+
+**Tools & Automation**  
+![Git](https://img.shields.io/badge/Git-181717?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-181717?style=flat-square&logo=postman&logoColor=white)
+![Puppeteer](https://img.shields.io/badge/Puppeteer-181717?style=flat-square&logo=puppeteer&logoColor=white)
+![Eclipse](https://img.shields.io/badge/Eclipse-181717?style=flat-square&logo=eclipseide&logoColor=white)
+
+---
+
+### Projects
+
+#### [SalesSavvy — E-Commerce Application](https://github.com/BhagyashreeDev/SalesSavvyFullStack)
+`Spring Boot · React · MySQL · JWT · Razorpay`
+- Full-stack e-commerce platform with role-based access control, HttpOnly cookie JWT auth, and 25+ REST APIs.
+- Integrated Razorpay HMAC-SHA256 payment verification and an admin analytics dashboard across 8 MySQL tables.
+
+#### [PulseMonitor — API & Website Uptime Monitor](https://github.com/BhagyashreeDev/pulse-monitor)
+`Native Node.js · HTTP Streams · Async I/O · Vanilla JS`
+- Uptime and health monitoring service built completely from scratch with **zero external npm dependencies**.
+- Benchmarks endpoints continuously, measures response latency in milliseconds, detects HTTP anomalies, and displays live status metrics.
+
+#### [Expense Tracker REST API](https://github.com/BhagyashreeDev/expense-tracker-api)
+`Java 21 · Spring Boot 3 · REST APIs`
+- Clean layered architecture (`Controller -> Service -> Repository -> Entity/DTO`) using native **Java 21 Records** and pattern matching without Lombok.
+- Supports expense tracking, category/date-range filtering, and monthly spending analytics.
+
+#### [FormCraft — Headless Form Backend](https://github.com/BhagyashreeDev/formcraft)
+`Node.js · Express.js · MongoDB Atlas · Mongoose · Vanilla JS`
+- Self-hosted form backend enabling static websites to collect submissions without writing custom server code.
+- Uses MongoDB flexible documents (`Schema.Types.Mixed`), honeypot spam filtering, cascade deletes, and CSV exports.
+
+#### [Book Stall Management](https://github.com/BhagyashreeDev/php-learning/tree/main/book-stall)
+`PHP · MySQL · JavaScript (AJAX) · Bootstrap 5`
+- Modular PHP & MySQL CRUD inventory app with cover image uploads and automatic file cleanup on edits and deletes.
+- Includes live AJAX (`XMLHttpRequest`) search/sorting without page reloads, MySQLi prepared statements, and XSS escaping.
+
+#### [SearchFix AI — Title Examination Copilot](https://github.com/BhagyashreeDev/AI-SearchFix)
+`Node.js · Express.js · Google Gemini API · Chrome Extension (Manifest V3)`
+- Multi-stage workflow that interprets revision requests, analyzes legal deeds and tax certificates, and extracts page-level evidence.
+- Paired with a Manifest V3 Chrome Extension communicating with Node.js REST APIs.
+
+#### [County Property Data Scrapers](https://github.com/BhagyashreeDev/Invicto-Rough-County) & [Excel-to-CSV Converter](https://github.com/BhagyashreeDev/Excel-To-Csv)
+`Node.js · Puppeteer · Data Automation`
+- Automated scrapers extracting county property and tax assessment records into structured datasets.
+- Built a Node.js utility that parses multi-sheet Excel workbooks into a compressed ZIP archive of CSV files.
+
+#### [Shop Management System](https://github.com/BhagyashreeDev/shop_management_system)
+`Java · Swing · Hibernate ORM · MySQL`
+- Desktop inventory and point-of-sale application with Admin/Staff authentication, One-to-One mapping, and dynamic HQL search queries.
+
+#### [Appointment Management System](https://github.com/BhagyashreeDev/appointment-management-system) & [Binary Orbit Simulation](https://github.com/BhagyashreeDev/binary-orbit-simulation)
+`React · HTML5 Canvas · Web Audio API` · [Appointment Demo](https://bhagyashreedev.github.io/appointment-management-system/) · [Orbit Simulation Demo](https://bhagyashreedev.github.io/binary-orbit-simulation/)
+- React scheduling app with modular state management, inline editing, and validation.
+- Interactive two-body gravitational mechanics physics simulation built with HTML5 Canvas and Web Audio API.
+
+---
+
+### Continuous Learning & Practice
+
+- **[DSA Practice (`Info-Prep`)](https://github.com/BhagyashreeDev/Info-Prep)** — Structured Data Structures & Algorithms practice in Java.
+- **[PHP & MySQL (`php-learning`)](https://github.com/BhagyashreeDev/php-learning)** — Progression from core PHP and OOP to MySQL CRUD and AJAX.
+- **[Agentic AI (`Agentic-AI-Daily-Learning`)](https://github.com/BhagyashreeDev/Agentic-AI-Daily-Learning)** — Hands-on LangGraph and stateful AI workflow experiments.
+- **[Core Fundamentals (`java-practice-snippets`, `js-basics-hub`)](https://github.com/BhagyashreeDev/java-practice-snippets)** — Java snippets and interactive JavaScript DOM labs.
+
+---
 
 <div align="center">
-
-<img src="https://skillicons.dev/icons?i=java,spring,nodejs,express,react,mysql,html,css,git,github,postman,vscode&theme=dark" alt="Skills Icons" />
-
-</div>
-
-| Category | Technologies & Tools |
-| :--- | :--- |
-| **Languages** | Java (Core & Advanced), JavaScript (ES6+), SQL |
-| **Backend & Architecture** | Spring Boot, Hibernate ORM, Node.js, Express.js, REST APIs, JWT Security, Maven |
-| **Frontend** | React, HTML5, CSS3, JavaScript DOM, Component State Management |
-| **Database & Persistence** | MySQL, Relational Schema Design, Complex Joins, Query Optimization |
-| **Automation & Tools** | Puppeteer, Git, GitHub, Postman, VS Code, Eclipse, MySQL Workbench |
-
----
-
-## Featured Projects
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🛒 [SalesSavvy — E-Commerce Application](https://github.com/BhagyashreeDev/SalesSavvyFullStack)
-**Full Stack Spring Boot & React Application**
-* Complete customer ordering, cart management, and payment checkout.
-* Spring Security with **JWT token authentication**, HttpOnly cookies, and custom role filters.
-* 25+ REST APIs with **Razorpay HMAC-SHA256 signature verification**.
-* Admin dashboard tracking sales metrics across 8 relational MySQL tables.
-
-[**View Source Code →**](https://github.com/BhagyashreeDev/SalesSavvyFullStack)
-
-</td>
-<td width="50%" valign="top">
-
-### 🔍 [SearchFix AI — Examination Copilot](https://github.com/BhagyashreeDev/AI-SearchFix)
-**AI Automation & Chrome Extension**
-* Interprets customer revision requests, classifies defects, and gathers legal document evidence.
-* Integrated **Google Gemini multimodal API** to parse multi-page deeds and tax records.
-* Manifest V3 Chrome Extension communicating with backend Node.js REST services.
-
-[**View Source Code →**](https://github.com/BhagyashreeDev/AI-SearchFix)
-
-</td>
-</tr>
-
-<tr>
-<td width="50%" valign="top">
-
-### 🏪 [Shop Management System](https://github.com/BhagyashreeDev/shop_management_system)
-**Enterprise Desktop Application**
-* Desktop inventory and point-of-sale management system.
-* Role-based authentication (Admin/Staff) built with **Java Swing UI**.
-* Dynamic HQL product queries and database persistence using **Hibernate ORM**.
-
-[**View Source Code →**](https://github.com/BhagyashreeDev/shop_management_system)
-
-</td>
-<td width="50%" valign="top">
-
-### 🏥 [Appointment Management System](https://github.com/BhagyashreeDev/appointment-management-system)
-**React Scheduling Web Application**
-* Focused on clean state management, modular components, and responsive design.
-* Inline record editing with instant client-side validation and local UI state.
-
-[**Live Demo →**](https://bhagyashreedev.github.io/appointment-management-system/) · [**View Source Code →**](https://github.com/BhagyashreeDev/appointment-management-system)
-
-</td>
-</tr>
-</table>
-
----
-
-## 📌 Currently Focused On
-
-```text
-• Engineering robust web data extraction and automation pipelines with Node.js & Puppeteer
-• Exploring practical Agentic AI architectures and LLM workflow integrations
-• Deepening backend microservices and Spring Boot REST API performance
-• Actively interviewing for Full-Time Software Engineering roles
-```
-
-<div align="center">
-  <sub>Designed & Coded with care • Bhagyashree Badadal</sub>
+  <sub>Bengaluru, India</sub>
 </div>
