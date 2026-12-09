@@ -120,5 +120,7 @@
 ---
 
 <div align="center">
+  <img src="./quote.svg" width="760" alt="quote" />
+  <br/>
   <sub>Bengaluru, India</sub>
 </div>
